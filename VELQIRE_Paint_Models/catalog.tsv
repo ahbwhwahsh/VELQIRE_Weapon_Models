@@ -1,0 +1,36 @@
+VPAINT-CATALOG 1
+glock18	Glock-18	glock18.mesh	Pistols
+hkp2000	P2000	hkp2000.mesh	Pistols
+usp_silencer	USP-S	usp_silencer.mesh	Pistols
+p250	P250	p250.mesh	Pistols
+elite	Dual Berettas	elite.mesh	Pistols
+fiveseven	Five-SeveN	fiveseven.mesh	Pistols
+tec9	Tec-9	tec9.mesh	Pistols
+cz75a	CZ75-Auto	cz75a.mesh	Pistols
+deagle	Desert Eagle	deagle.mesh	Pistols
+revolver	R8 Revolver	revolver.mesh	Pistols
+taser	Zeus x27	taser.mesh	Pistols
+mac10	MAC-10	mac10.mesh	SMGs
+mp9	MP9	mp9.mesh	SMGs
+mp7	MP7	mp7.mesh	SMGs
+mp5sd	MP5-SD	mp5sd.mesh	SMGs
+ump45	UMP-45	ump45.mesh	SMGs
+p90	P90	p90.mesh	SMGs
+bizon	PP-Bizon	bizon.mesh	SMGs
+ak47	AK-47	ak47.mesh	Rifles
+m4a4	M4A4	m4a4.mesh	Rifles
+m4a1_silencer	M4A1-S	m4a1_silencer.mesh	Rifles
+famas	FAMAS	famas.mesh	Rifles
+galilar	Galil AR	galilar.mesh	Rifles
+aug	AUG	aug.mesh	Rifles
+sg556	SG 553	sg556.mesh	Rifles
+awp	AWP	awp.mesh	Sniper Rifles
+ssg08	SSG 08	ssg08.mesh	Sniper Rifles
+scar20	SCAR-20	scar20.mesh	Sniper Rifles
+g3sg1	G3SG1	g3sg1.mesh	Sniper Rifles
+nova	Nova	nova.mesh	Shotguns
+xm1014	XM1014	xm1014.mesh	Shotguns
+mag7	MAG-7	mag7.mesh	Shotguns
+sawedoff	Sawed-Off	sawedoff.mesh	Shotguns
+m249	M249	m249.mesh	Heavy
+negev	Negev	negev.mesh	Heavy

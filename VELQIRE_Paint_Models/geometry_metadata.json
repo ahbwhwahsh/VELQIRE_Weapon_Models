@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "glock18",
+    "source": "weapon_pist_glock18.obj",
+    "src_sha256": "48d542ccc9c62a20196600e50c41334e1885b7fa71deebd1ca6f8c1512041ce8",
+    "source_vertices": 12733,
+    "source_faces": 15265,
+    "out_vertices": 3509,
+    "out_faces": 6799,
+    "bounds": [
+      [
+        -1.0,
+        -0.1513237,
+        -0.6493189
+      ],
+      [
+        1.0,
+        0.1513237,
+        0.6493189
+      ]
+    ],
+    "removed": {
+      "duplicate_source": 18,
+      "degenerate_source": 2,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "513f05e1c13f2f77d10241d8e2ed208ed9977674d1a32db9d4f06f1fc5ff0dff",
+    "name": "Glock-18",
+    "category": "Pistols"
+  },
+  {
+    "id": "hkp2000",
+    "source": "weapon_pist_hkp2000.obj",
+    "src_sha256": "c23303f5201f966ae66dd5f892ec9a9256a182ee833d94d20ad09633f667e6f6",
+    "source_vertices": 13645,
+    "source_faces": 15139,
+    "out_vertices": 3476,
+    "out_faces": 6800,
+    "bounds": [
+      [
+        -1.0,
+        -0.2026753,
+        -0.7735848
+      ],
+      [
+        1.0,
+        0.2026753,
+        0.7735848
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "67126d707f0a185cb5a1050caaec7a7afa9c861c6dc6836640a391eea3ee9539",
+    "name": "P2000",
+    "category": "Pistols"
+  },
+  {
+    "id": "usp_silencer",
+    "source": "weapon_pist_usp_silencer.obj",
+    "src_sha256": "87893290cfec3ed6521ce65498412491da0f738bc378df0b2c0b41a23ec4345b",
+    "source_vertices": 15878,
+    "source_faces": 18918,
+    "out_vertices": 3705,
+    "out_faces": 7099,
+    "bounds": [
+      [
+        -1.0,
+        -0.1069643,
+        -0.4032738
+      ],
+      [
+        1.0,
+        0.1069643,
+        0.4032738
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "858cfc6c66c4cd94cbab05758f023cfdf869b1a67f937cf914a54a6eacd4a8cb",
+    "name": "USP-S",
+    "category": "Pistols"
+  },
+  {
+    "id": "p250",
+    "source": "weapon_pist_p250.obj",
+    "src_sha256": "c0a4b6c8c136893ea9f178bf6c5544b96d90aa1ec7080f2deffcd904a05dea0c",
+    "source_vertices": 13192,
+    "source_faces": 15743,
+    "out_vertices": 3527,
+    "out_faces": 6800,
+    "bounds": [
+      [
+        -1.0,
+        -0.1761238,
+        -0.6906046
+      ],
+      [
+        1.0,
+        0.1761238,
+        0.6906046
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 3,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "ade82cde8b00644e8761cd561e8156ec5a0396a530266ec3c629af92fb59c572",
+    "name": "P250",
+    "category": "Pistols"
+  },
+  {
+    "id": "elite",
+    "source": "weapon_pist_elite.obj",
+    "src_sha256": "ebc8e9ad58e752f81ee2dddee0ae9acc9d09d1d5083f2cc84ba82ef5dd4c4394",
+    "source_vertices": 17813,
+    "source_faces": 20983,
+    "out_vertices": 3736,
+    "out_faces": 7199,
+    "bounds": [
+      [
+        -1.0,
+        -0.1623107,
+        -0.6270746
+      ],
+      [
+        1.0,
+        0.1623107,
+        0.6270746
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "72ebd852f5cd521badc5986c5f155e10b862212c78c247a6cde850cddbfe507e",
+    "name": "Dual Berettas",
+    "category": "Pistols"
+  },
+  {
+    "id": "fiveseven",
+    "source": "weapon_pist_fiveseven.obj",
+    "src_sha256": "877746bc30928819a4da78e20ddcdb4fda0db12dc2cc02f15b4dded47b9bde72",
+    "source_vertices": 19646,
+    "source_faces": 24847,
+    "out_vertices": 3940,
+    "out_faces": 7399,
+    "bounds": [
+      [
+        -1.0,
+        -0.1579785,
+        -0.6778445
+      ],
+      [
+        1.0,
+        0.1579785,
+        0.6778445
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "e476685f7230892f31a70f6a386414d8a1ab12afd6b72f9723ba477673d46059",
+    "name": "Five-SeveN",
+    "category": "Pistols"
+  },
+  {
+    "id": "tec9",
+    "source": "weapon_pist_tec9.obj",
+    "src_sha256": "9cfc2069c6816ac3eace1b6cff2c28dec68840f7fd96f7622408e64ca94e4fe0",
+    "source_vertices": 18010,
+    "source_faces": 21812,
+    "out_vertices": 3765,
+    "out_faces": 7400,
+    "bounds": [
+      [
+        -1.0,
+        -0.1784019,
+        -0.755801
+      ],
+      [
+        1.0,
+        0.1784019,
+        0.755801
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 2,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "014d99fa874e7670c6b6ab68429f8142b5809d5f424866d77f37501bbb1d0a8a",
+    "name": "Tec-9",
+    "category": "Pistols"
+  },
+  {
+    "id": "cz75a",
+    "source": "weapon_pist_cz75a.obj",
+    "src_sha256": "4a74aee59675b7afd313af09dc82d4318e0c9169edc4c9d93a30b2fba1771e49",
+    "source_vertices": 18458,
+    "source_faces": 22401,
+    "out_vertices": 3867,
+    "out_faces": 7398,
+    "bounds": [
+      [
+        -1.0,
+        -0.133454,
+        -0.6464366
+      ],
+      [
+        1.0,
+        0.133454,
+        0.6464366
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "056307e3a8705a44de276503215fc9aa161f10ad1ed2034fc5c81b09f677bbfc",
+    "name": "CZ75-Auto",
+    "category": "Pistols"
+  },
+  {
+    "id": "deagle",
+    "source": "weapon_pist_deagle.obj",
+    "src_sha256": "56d3038484655236fa8b2dc095a165e2fc7f52d0f5c05ebd935d0eed58b4471a",
+    "source_vertices": 15040,
+    "source_faces": 18269,
+    "out_vertices": 3723,
+    "out_faces": 7200,
+    "bounds": [
+      [
+        -1.0,
+        -0.1509538,
+        -0.5767698
+      ],
+      [
+        1.0,
+        0.1509538,
+        0.5767698
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 2,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "9a43a0541d5c7b8124feb757d92597fafecbb9ad944f308e767c6367eac13dfb",
+    "name": "Desert Eagle",
+    "category": "Pistols"
+  },
+  {
+    "id": "revolver",
+    "source": "weapon_pist_revolver.obj",
+    "src_sha256": "fc85f1ed8cf41bd8da694b78402b66bd3ee8f078a6d80b6734eb82a633b762dd",
+    "source_vertices": 22604,
+    "source_faces": 25036,
+    "out_vertices": 3852,
+    "out_faces": 7600,
+    "bounds": [
+      [
+        -1.0,
+        -0.1640924,
+        -0.600089
+      ],
+      [
+        1.0,
+        0.1640924,
+        0.600089
+      ]
+    ],
+    "removed": {
+      "duplicate_source": 20,
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "259378c16183940cd673b5c59f098516f8461c4b1df506f82ad0f813a38ccc36",
+    "name": "R8 Revolver",
+    "category": "Pistols"
+  },
+  {
+    "id": "taser",
+    "source": "weapon_pist_taser.obj",
+    "src_sha256": "dfd9443ab39113ec1ea7fdd0e7a79e8a158fe53b5d7c3595952fa3e78c9ca9fd",
+    "source_vertices": 5956,
+    "source_faces": 8090,
+    "out_vertices": 3050,
+    "out_faces": 6000,
+    "bounds": [
+      [
+        -1.0,
+        -0.1935693,
+        -0.7126634
+      ],
+      [
+        1.0,
+        0.1935693,
+        0.7126634
+      ]
+    ],
+    "removed": {
+      "duplicate_source": 90,
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "9cf6f55a6b6f48ab0b4eba4bd2518e8fcdcbebc55e548b6fd7e6ba2cb9b2bbbf",
+    "name": "Zeus x27",
+    "category": "Pistols",
+    "winding_faces_reoriented": 12
+  },
+  {
+    "id": "mac10",
+    "source": "weapon_smg_mac10.obj",
+    "src_sha256": "490682e3a66cb79da80833a321c5582a6f1f8dabbf67de761140ca05305392bc",
+    "source_vertices": 19936,
+    "source_faces": 25308,
+    "out_vertices": 4317,
+    "out_faces": 8100,
+    "bounds": [
+      [
+        -1.0,
+        -0.1915026,
+        -0.9380131
+      ],
+      [
+        1.0,
+        0.1915026,
+        0.9380131
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 1,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "11f5684ef6ba117927b02fcbfc2de0f849e557c99a60ec88113c28d96425ec98",
+    "name": "MAC-10",
+    "category": "SMGs"
+  },
+  {
+    "id": "mp9",
+    "source": "weapon_smg_mp9.obj",
+    "src_sha256": "df4ee22c42e0780bd16ed90a1578c91f2302e42b54e3382eb19da9152673e569",
+    "source_vertices": 24372,
+    "source_faces": 31004,
+    "out_vertices": 4341,
+    "out_faces": 8399,
+    "bounds": [
+      [
+        -1.0,
+        -0.0911277,
+        -0.470835
+      ],
+      [
+        1.0,
+        0.0911277,
+        0.470835
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "36793f30ebd47a4b82d1007309b37ad2c8657e491dceb89d4dc91ceaf77b1062",
+    "name": "MP9",
+    "category": "SMGs"
+  },
+  {
+    "id": "mp7",
+    "source": "weapon_smg_mp7.obj",
+    "src_sha256": "26dfd50c2b2969e664058dcdf1d1df3c94ee43d26f0b10d342cf124046e9cdbf",
+    "source_vertices": 26517,
+    "source_faces": 29580,
+    "out_vertices": 4531,
+    "out_faces": 8400,
+    "bounds": [
+      [
+        -1.0,
+        -0.1438379,
+        -0.7180214
+      ],
+      [
+        1.0,
+        0.1438379,
+        0.7180214
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "fdb0a4a9f11cae4c2bcc986e6104758a7e1573c85019b9f002c5582ecc73d12a",
+    "name": "MP7",
+    "category": "SMGs"
+  },
+  {
+    "id": "mp5sd",
+    "source": "weapon_smg_mp5sd.obj",
+    "src_sha256": "33f56293f6bb45e4a5f9a0bde37c4f2246505d1cbcbaa8e04e11e2158a896e3c",
+    "source_vertices": 28715,
+    "source_faces": 37799,
+    "out_vertices": 4568,
+    "out_faces": 8699,
+    "bounds": [
+      [
+        -1.0,
+        -0.094239,
+        -0.4242764
+      ],
+      [
+        1.0,
+        0.094239,
+        0.4242764
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 1,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "af2427f401d529ce8b1fd106f44fd4616b22a6ad5f5f41ddddfa7c9b61683800",
+    "name": "MP5-SD",
+    "category": "SMGs"
+  },
+  {
+    "id": "ump45",
+    "source": "weapon_smg_ump45.obj",
+    "src_sha256": "b94329989cd430d4a216df586b60fca7156cf552ff724c05ec94c5c25bb45dfe",
+    "source_vertices": 27666,
+    "source_faces": 32793,
+    "out_vertices": 4441,
+    "out_faces": 8200,
+    "bounds": [
+      [
+        -1.0,
+        -0.0908787,
+        -0.4727664
+      ],
+      [
+        1.0,
+        0.0908787,
+        0.4727664
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "bcf2a5128df93dee6d42e3e45c29153c63641bea2725ba253cbd2f6d9d50b52c",
+    "name": "UMP-45",
+    "category": "SMGs"
+  },
+  {
+    "id": "p90",
+    "source": "weapon_smg_p90.obj",
+    "src_sha256": "dfb588f70592833e134ddde88592240e3422db147127fcc3673d9a5b46135e35",
+    "source_vertices": 22082,
+    "source_faces": 24784,
+    "out_vertices": 4327,
+    "out_faces": 8399,
+    "bounds": [
+      [
+        -1.0,
+        -0.1116773,
+        -0.4263419
+      ],
+      [
+        1.0,
+        0.1116773,
+        0.4263419
+      ]
+    ],
+    "removed": {
+      "duplicate_source": 7,
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "8ce08451c40eabe55e95bfb763f7a09e19a3087f2d1ce3dfa8921a820c11beb9",
+    "name": "P90",
+    "category": "SMGs"
+  },
+  {
+    "id": "bizon",
+    "source": "weapon_smg_bizon.obj",
+    "src_sha256": "87e7b0a1917c9e731c40bc331cf57c9fa16b2f9ba432cb2ddfa244431943bb04",
+    "source_vertices": 23584,
+    "source_faces": 26914,
+    "out_vertices": 4553,
+    "out_faces": 8400,
+    "bounds": [
+      [
+        -1.0,
+        -0.1074277,
+        -0.2781455
+      ],
+      [
+        1.0,
+        0.1074277,
+        0.2781455
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "0bddc49aee8d662c394797c23bcb67cbb011b259e4a5e5f543709a79a15764a4",
+    "name": "PP-Bizon",
+    "category": "SMGs"
+  },
+  {
+    "id": "ak47",
+    "source": "weapon_rif_ak47.obj",
+    "src_sha256": "dae29ee5cadfbf17f84d50d0fe1d50500988e45886571f17bf5eab0d4065654f",
+    "source_vertices": 21548,
+    "source_faces": 26133,
+    "out_vertices": 5028,
+    "out_faces": 9100,
+    "bounds": [
+      [
+        -1.0,
+        -0.0749551,
+        -0.2870635
+      ],
+      [
+        1.0,
+        0.0749551,
+        0.2870635
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "f8d831c0de2b5b3de2bacb2098eb4f0643741ef970e30b3fcd9bce09b98186e6",
+    "name": "AK-47",
+    "category": "Rifles"
+  },
+  {
+    "id": "m4a4",
+    "source": "weapon_rif_m4a4.obj",
+    "src_sha256": "37179368f9bcd869776d3f7a34bfad39125b74ca02ba9f394dfd6c9b307b4a55",
+    "source_vertices": 39881,
+    "source_faces": 45422,
+    "out_vertices": 5127,
+    "out_faces": 9600,
+    "bounds": [
+      [
+        -1.0,
+        -0.1019198,
+        -0.3261
+      ],
+      [
+        1.0,
+        0.1019198,
+        0.3261
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "0075ebe0d6a5eaf63d4c80d0c1cddf35a2b598a2fd7a37ae9b416fbcd3a32db2",
+    "name": "M4A4",
+    "category": "Rifles"
+  },
+  {
+    "id": "m4a1_silencer",
+    "source": "weapon_rif_m4a1_silencer.obj",
+    "src_sha256": "a8a00b05baf810d813b18aa3f39f529c799b32463915124646f569d669998fa2",
+    "source_vertices": 37007,
+    "source_faces": 45376,
+    "out_vertices": 5128,
+    "out_faces": 9600,
+    "bounds": [
+      [
+        -1.0,
+        -0.0652669,
+        -0.2541871
+      ],
+      [
+        1.0,
+        0.0652669,
+        0.2541871
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 4,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "32ccd4a8244e47d7caa775acaf4fc9f98f587408990c1fefb880b219f8eb369a",
+    "name": "M4A1-S",
+    "category": "Rifles"
+  },
+  {
+    "id": "famas",
+    "source": "weapon_rif_famas.obj",
+    "src_sha256": "beb1f890dd48e2b5e78bd3daec1ed511ede2ae0614321cc02164001d1d863e7a",
+    "source_vertices": 27118,
+    "source_faces": 32869,
+    "out_vertices": 5040,
+    "out_faces": 9100,
+    "bounds": [
+      [
+        -1.0,
+        -0.0939658,
+        -0.3743616
+      ],
+      [
+        1.0,
+        0.0939658,
+        0.3743616
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "5678bc8ac9d1abf56954d948acca12b18eef539d5887b69184f8355271cb5db5",
+    "name": "FAMAS",
+    "category": "Rifles"
+  },
+  {
+    "id": "galilar",
+    "source": "weapon_rif_galilar.obj",
+    "src_sha256": "eb94e862f82b574eb0c7c938298bf3c3bd7d2e80c6393444317c92ee351c8f2e",
+    "source_vertices": 36063,
+    "source_faces": 41074,
+    "out_vertices": 4988,
+    "out_faces": 9299,
+    "bounds": [
+      [
+        -1.0,
+        -0.0917195,
+        -0.3497374
+      ],
+      [
+        1.0,
+        0.0917195,
+        0.3497374
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 2,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "475a88ec5f0118eb28749138fee14cc822fc26af039d649deaba603345742f9d",
+    "name": "Galil AR",
+    "category": "Rifles"
+  },
+  {
+    "id": "aug",
+    "source": "weapon_rif_aug.obj",
+    "src_sha256": "e0f35aab301c89d068773e7fb3ff5cf190051f746c86caaac412542cbc336040",
+    "source_vertices": 34107,
+    "source_faces": 39937,
+    "out_vertices": 4950,
+    "out_faces": 9300,
+    "bounds": [
+      [
+        -1.0,
+        -0.1222055,
+        -0.4464628
+      ],
+      [
+        1.0,
+        0.1222055,
+        0.4464628
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 14,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "f73fd1b1a6da85014b5f01bcf864e7043473b6dc61a0f1bc35cfc338b402fb41",
+    "name": "AUG",
+    "category": "Rifles"
+  },
+  {
+    "id": "sg556",
+    "source": "weapon_rif_sg556.obj",
+    "src_sha256": "1c45239171a7faca6315e2f9cb0be7d0aba1ced6c1f9e6375ef6df75aa658bdb",
+    "source_vertices": 46402,
+    "source_faces": 52361,
+    "out_vertices": 5109,
+    "out_faces": 9700,
+    "bounds": [
+      [
+        -1.0,
+        -0.0849967,
+        -0.3540352
+      ],
+      [
+        1.0,
+        0.0849967,
+        0.3540352
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 3,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "cd90f19e97ef3487d8b64228df9a2212cf6d1595e27d937eeda6877f859daca1",
+    "name": "SG 553",
+    "category": "Rifles"
+  },
+  {
+    "id": "awp",
+    "source": "weapon_snip_awp.obj",
+    "src_sha256": "6a7f6fd0d4e532935b02a9b6537acd0aa9d5b46a24cef770576e047ef2baa814",
+    "source_vertices": 33786,
+    "source_faces": 39769,
+    "out_vertices": 5221,
+    "out_faces": 9600,
+    "mesh_sha256": "e524b8af21d4bc35586394da1285debfb60c030956cf0fe6ab75c232955d52ed",
+    "awp_preserved": true,
+    "name": "AWP",
+    "category": "Sniper Rifles"
+  },
+  {
+    "id": "ssg08",
+    "source": "weapon_snip_ssg08.obj",
+    "src_sha256": "a76297e76a684dd29c6d9a4463f0d89b01d29d90ad3fca2f1ea6bf5055415c29",
+    "source_vertices": 41977,
+    "source_faces": 49257,
+    "out_vertices": 5073,
+    "out_faces": 9600,
+    "bounds": [
+      [
+        -1.0,
+        -0.0987108,
+        -0.2443575
+      ],
+      [
+        1.0,
+        0.0987108,
+        0.2443575
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 25,
+      "duplicate_source": 1,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "249e6648a446336dbf43e24ac19d930529be4f49ea0cbf6c7124c103971fcbba",
+    "name": "SSG 08",
+    "category": "Sniper Rifles"
+  },
+  {
+    "id": "scar20",
+    "source": "weapon_snip_scar20.obj",
+    "src_sha256": "275590af2ae4c1e55fc28b2523756d3ef80e9783836c2979497919623db5ac12",
+    "source_vertices": 48244,
+    "source_faces": 55076,
+    "out_vertices": 5195,
+    "out_faces": 9800,
+    "bounds": [
+      [
+        -1.0,
+        -0.0706109,
+        -0.2541063
+      ],
+      [
+        1.0,
+        0.0706109,
+        0.2541063
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "e95d149302b1deb249812b5bb48875a94bbc866af980c6f04f91b390c51dfeab",
+    "name": "SCAR-20",
+    "category": "Sniper Rifles"
+  },
+  {
+    "id": "g3sg1",
+    "source": "weapon_snip_g3sg1.obj",
+    "src_sha256": "071519a00d562766c71c2620b53d4ca27415915b0fc79ce1837004e5c9351936",
+    "source_vertices": 38862,
+    "source_faces": 47636,
+    "out_vertices": 5134,
+    "out_faces": 9600,
+    "bounds": [
+      [
+        -1.0,
+        -0.0562459,
+        -0.259449
+      ],
+      [
+        1.0,
+        0.0562459,
+        0.259449
+      ]
+    ],
+    "removed": {
+      "duplicate_source": 18,
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "67b15d89d5255cbe87a55063262985880767f320541684eb7ee035864d3fcf70",
+    "name": "G3SG1",
+    "category": "Sniper Rifles"
+  },
+  {
+    "id": "nova",
+    "source": "weapon_shot_nova.obj",
+    "src_sha256": "138948749cd6a19e47466babf706c747925fc046f75a315b0a325f45ed2f9133",
+    "source_vertices": 19272,
+    "source_faces": 25908,
+    "out_vertices": 4076,
+    "out_faces": 7799,
+    "bounds": [
+      [
+        -1.0,
+        -0.0519197,
+        -0.2028875
+      ],
+      [
+        1.0,
+        0.0519197,
+        0.2028875
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 2,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "f66b9e2171f21203ba3ae168c6887a9aeffd78e76db871bcb7b5352deb9caa61",
+    "name": "Nova",
+    "category": "Shotguns"
+  },
+  {
+    "id": "xm1014",
+    "source": "weapon_shot_xm1014.obj",
+    "src_sha256": "01652b4c37b0d80868d74911fbea65adbd096abbcd3197383489c48d85f2c457",
+    "source_vertices": 25006,
+    "source_faces": 29982,
+    "out_vertices": 4496,
+    "out_faces": 8499,
+    "bounds": [
+      [
+        -1.0,
+        -0.0626444,
+        -0.1949273
+      ],
+      [
+        1.0,
+        0.0626444,
+        0.1949273
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 3,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "a4c45759b12ff4b36a76558dd949caf285a1ae592b10dc514ced44e7ddb8555a",
+    "name": "XM1014",
+    "category": "Shotguns"
+  },
+  {
+    "id": "mag7",
+    "source": "weapon_shot_mag7.obj",
+    "src_sha256": "74b276619ac09542feb857b97a544ac234c7f2e5ff99d301bd4d479588d9deae",
+    "source_vertices": 16081,
+    "source_faces": 19968,
+    "out_vertices": 4169,
+    "out_faces": 7900,
+    "bounds": [
+      [
+        -1.0,
+        -0.1032459,
+        -0.3990436
+      ],
+      [
+        1.0,
+        0.1032459,
+        0.3990436
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 0,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "d2d5b7fdd467c2fa9cbabcda354bc3e49bd20b7273d32e9255a6fe558a742d13",
+    "name": "MAG-7",
+    "category": "Shotguns"
+  },
+  {
+    "id": "sawedoff",
+    "source": "weapon_shot_sawedoff.obj",
+    "src_sha256": "66bf57fe2f4a2c53cb500d4a1a516ba5cccd1b4b41b12d3715f1ce3500cb28cd",
+    "source_vertices": 10588,
+    "source_faces": 13990,
+    "out_vertices": 3474,
+    "out_faces": 6699,
+    "bounds": [
+      [
+        -1.0,
+        -0.0737601,
+        -0.2023596
+      ],
+      [
+        1.0,
+        0.0737601,
+        0.2023596
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 2,
+      "duplicate_source": 1,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "dbea641e83aad61a5dcecbca45cbf477c587133548e1872a72dbf4c8eb8e6466",
+    "name": "Sawed-Off",
+    "category": "Shotguns"
+  },
+  {
+    "id": "m249",
+    "source": "weapon_mach_m249.obj",
+    "src_sha256": "b26b6e57e2886622c7931af543216f7a5cbe2d0d6877e49c85a549189f463208",
+    "source_vertices": 53384,
+    "source_faces": 58962,
+    "out_vertices": 5754,
+    "out_faces": 10000,
+    "bounds": [
+      [
+        -1.0,
+        -0.1773696,
+        -0.2411424
+      ],
+      [
+        1.0,
+        0.1773696,
+        0.2411424
+      ]
+    ],
+    "removed": {
+      "duplicate_source": 48,
+      "degenerate_source": 2,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "94502fd932619fc0612547663081ef4b31c7440c17e9761d8f9c9667f6e2097e",
+    "name": "M249",
+    "category": "Heavy"
+  },
+  {
+    "id": "negev",
+    "source": "weapon_mach_negev.obj",
+    "src_sha256": "7a62fb9c160c2ca8afdd7b855a9fa4982d780ff7bd4117a68d63f7a1ec175108",
+    "source_vertices": 50915,
+    "source_faces": 57091,
+    "out_vertices": 5906,
+    "out_faces": 9999,
+    "bounds": [
+      [
+        -1.0,
+        -0.2231465,
+        -0.299266
+      ],
+      [
+        1.0,
+        0.2231465,
+        0.299266
+      ]
+    ],
+    "removed": {
+      "degenerate_source": 1,
+      "degenerate_final": 0,
+      "duplicate_final": 0
+    },
+    "mesh_sha256": "eb0e618ca72b0d3bba9b3370524e932a990273602c8c189c685636d0479faff6",
+    "name": "Negev",
+    "category": "Heavy"
+  }
+]
