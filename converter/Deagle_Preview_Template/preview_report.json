@@ -1,0 +1,96 @@
+{
+  "official_obj_sha256": "56d3038484655236fa8b2dc095a165e2fc7f52d0f5c05ebd935d0eed58b4471a",
+  "triangles": 18269,
+  "glb_vertices": 15068,
+  "obj_vertex_records": 15040,
+  "primary_uv": "TEXCOORD_0; glTF V=1-OBJ V",
+  "uv_all_within_1.01e-4": true,
+  "uv_max_error": 9.661552205430047e-05,
+  "position_scale": 0.0254,
+  "position_translation": [
+    1.925241410762079e-05,
+    -0.004823257996020319,
+    -0.02592912925557135
+  ],
+  "combined_error_max": 0.00010520875016550732,
+  "position_error_max": 4.491123772706251e-05,
+  "weighted_joints": 5,
+  "used_joint_vertices": {
+    "0": 7160,
+    "1": 3569,
+    "2": 290,
+    "3": 3427,
+    "4": 622
+  },
+  "source_file": "source/DEAGLE.glb",
+  "source_sha256": "3f50925987b2559f82eb844dda872941dc64c621b8ba9fadce78ef35a044a6ea",
+  "archive_sha256": "074a485c3036661bf18e71dd61ce161a31509a4e2e128bdc5276dbd74b9495b0",
+  "source_animations": 52,
+  "selected_generic_clips": [
+    {
+      "name": "preview_clip_00",
+      "source_index": 5,
+      "seconds": 0.0,
+      "frames_24fps": 1,
+      "max_channel_delta": 0
+    },
+    {
+      "name": "preview_clip_01",
+      "source_index": 3,
+      "seconds": 1.0,
+      "frames_24fps": 25,
+      "max_channel_delta": 7.791684150695801
+    },
+    {
+      "name": "preview_clip_02",
+      "source_index": 13,
+      "seconds": 5.666666507720947,
+      "frames_24fps": 137,
+      "max_channel_delta": 7.753006935119629
+    },
+    {
+      "name": "preview_clip_03",
+      "source_index": 17,
+      "seconds": 8.5,
+      "frames_24fps": 205,
+      "max_channel_delta": 7.880239486694336
+    },
+    {
+      "name": "preview_clip_04",
+      "source_index": 19,
+      "seconds": 2.1666667461395264,
+      "frames_24fps": 53,
+      "max_channel_delta": 10.513683319091797
+    }
+  ],
+  "artifact_sha256": "8ad562008d8ed7ba8bda10724b86513484f39a11a772df40df97278b486646eb",
+  "pbr": {
+    "source_texture_size": [
+      4096,
+      4096
+    ],
+    "template_texture_size": [
+      512,
+      512
+    ],
+    "files": {
+      "normal.tga": {
+        "bytes": 786476,
+        "sha256": "f445afe3660e854f62226998e5a58ae60d3dcd36337fd4c222c8f1cce9f86a87"
+      },
+      "ao.tga": {
+        "bytes": 786476,
+        "sha256": "8b4ac5d0b497cbbc5342674175f5dcf956ca5ca9a9a13e069171cd1db9028f20"
+      },
+      "roughness.tga": {
+        "bytes": 786476,
+        "sha256": "67fc722f428ffe4dd6f250d4eb39a0c57af1f2047e06dd963b7a5a0cbb27564e"
+      },
+      "metalness.tga": {
+        "bytes": 786476,
+        "sha256": "fc25b57c35e39f2863a360aa7bd2569d0bb4af645f84618fb39350f376954ebe"
+      }
+    }
+  },
+  "scope": "Independent private visual artwork, no engine integration or game replacement"
+}

@@ -1,0 +1,51 @@
+{
+  "mesh": {
+    "bytes": 802060,
+    "sha256": "d3a32de422eb2b7c025d75839769de0280072e5e2fe4ddc09b9c7e4b3c3f6044"
+  },
+  "joints": 5,
+  "mesh_vertices": 15068,
+  "mesh_triangles": 18269,
+  "clips": [
+    {
+      "bytes": 45084,
+      "sha256": "092805c8ebf1c74824f3ef192c07a465f8c00736a03f805d527da3becac644a7",
+      "name": "preview_clip_00",
+      "frames": 1,
+      "fps": 24,
+      "sampled_pose_delta": 0.0
+    },
+    {
+      "bytes": 58716,
+      "sha256": "feb1e7e25f67731f9137c6ab1a34b44c89a36bab7cbd943190ca13be4f3d772c",
+      "name": "preview_clip_01",
+      "frames": 25,
+      "fps": 24,
+      "sampled_pose_delta": 7.10105037689209
+    },
+    {
+      "bytes": 98588,
+      "sha256": "5299f44fb72d3f3c12556b96ad1f9703c95199a7c90b8189c29f17d4588b31fc",
+      "name": "preview_clip_02",
+      "frames": 137,
+      "fps": 24,
+      "sampled_pose_delta": 5.354362487792969
+    },
+    {
+      "bytes": 123692,
+      "sha256": "511530aa6b88a5893a2d25aa300c769e5144ca929dbed392d7ac7740f9c7ba6a",
+      "name": "preview_clip_03",
+      "frames": 205,
+      "fps": 24,
+      "sampled_pose_delta": 7.477939009666443
+    },
+    {
+      "bytes": 68604,
+      "sha256": "72aa223005038c316033c5f43f25d96fd6df176504cd6f7cc065f2e4069e3c51",
+      "name": "preview_clip_04",
+      "frames": 53,
+      "fps": 24,
+      "sampled_pose_delta": 7.470829486846924
+    }
+  ]
+}
